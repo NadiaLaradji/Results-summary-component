@@ -177,7 +177,7 @@ button:hover{
 }
 
 
-@media (max-width:375px){
+@media (max-width:1080px){
     body{
         margin: 0px;
         padding-top: 10px;
@@ -193,4 +193,5 @@ button:hover{
     .secand-box{
         width: 100%;
     }
+
 }
